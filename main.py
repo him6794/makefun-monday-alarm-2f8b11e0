@@ -11,8 +11,7 @@ import os
 
 _HEAD = "My alarm didn't fail this morning: it staged a protest, "
 _TAIL = (
-    "recruited my phone and toothbrush as union reps, and demanded a "
-    "weekend before anyone could wake up."
+    "recruited my phone and toothbrush as union reps, and demanded a weekend."
 )
 ENTRY_LINE = _HEAD + _TAIL
 MAX_CHARS = 160
